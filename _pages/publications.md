@@ -15,15 +15,6 @@ You can also find my latest articles on [Google Scholar](https://scholar.google.
 
 ---
 
-<!-- ### Exploring the Dynamic Interplay between Motorcycle and Car Population in Dhaka: A Vector Autoregression Approach
-
-*International Conference on Civil Engineering Research & Innovations (ICCEI 2025)*, 2025 [Link]()
-
-This paper uses a vector autoregression approach to study how motorcycle and car populations in Dhaka influence each other.
-
-Recommended citation: **Tisha, T. I.**, Enam, A. (2025). "Exploring the Dynamic Interplay between Motorcycle and Car Population in Dhaka: A Vector Autoregression Approach." *ICCEI 2025*, Rajshahi, Bangladesh.
--->
-
 ### Exploring First and Last Mile Connectivity and Its Effect on Metro Ridership: A Case Study of Dhaka's MRT System
 
 *International Conference on Civil Engineering Research & Innovations (ICCEI 2025)*, 2025 [Link](https://www.researchgate.net/publication/401049844)
