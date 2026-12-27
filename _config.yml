@@ -1,7 +1,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "🚦🚆🛣️🚸🍜🌍✈️"
+title                    : "Tinvi Islam Tisha"
 title_separator          : "-"
 name                     : &name "Tinvi Islam"
 description              : &description "Academic Portfolio of Tinvi Islam Tisha"  # Update this with a general description of your site, this is the default if not overridden by a page
@@ -16,10 +16,10 @@ repository               : "tinviislam/tinviislam.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Tinvi Islam Tisha"
+  name             : "🚦🚆🛣️🚸🍜🌍✈️"
   pronouns         : "she/her"  
   bio              : "<strong>Transport Enthusiast</strong>, <strong>Epicure</strong>, <strong>Wanderer</strong>"
-  location         : "Raleigh, NC, US"
+  location         : "Raleigh, NC, United States"
   employer         : # employer
   uri              : # URL
   email            : "tinviislamtisha@gmail.com" 
