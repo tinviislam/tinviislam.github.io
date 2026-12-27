@@ -9,7 +9,9 @@ redirect_from:
 
 as-sa-LAA-mu ʿa-LAY-kum wa raḥ-ma-tul-LAA-hi wa ba-ra-KAA-tuh<br>*May the peace, mercy, and blessings of Allah be upon you*
 
+<div style="text-align: justify;" markdown="1">
 I am a graduate student in civil engineering. I am interested in how microtransit and other emerging mobility services can make transportation more equitable, and in using econometric models to study travel behavior. Before joining NC State, I studied heavy-vehicle crash severity, trends in the motor-vehicle population, and mode-choice behavior for Mass Rapid Transit (MRT) access and egress. I have experience with discrete choice models, econometric models, and traffic simulation, and I work with R and VISSIM. I am always happy to connect about research and collaboration.
+</div>
 
 Thrust behind my research interests
 ======
