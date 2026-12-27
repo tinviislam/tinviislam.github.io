@@ -1,6 +1,6 @@
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "mint" # The available theme options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available theme options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Tinvi Islam Tisha"
 title_separator          : "-"
 name                     : &name "Tinvi Islam Tisha"
@@ -18,7 +18,7 @@ author:
   avatar           : "profile.png"
   name             : "🚦🚆🛣️🚸🍜🌍✈️"
   pronouns         : # "she/her" 
-  bio              : "<span style='display: block; text-align: center;'><strong>Transport Enthusiast</strong><br><strong>Epicure</strong><br><strong>Wanderer</strong></span>"
+  bio              : "<strong>Transport Enthusiast</strong><br><strong>Epicure</strong><br><strong>Wanderer</strong>"
   location         : "Raleigh, NC, United States"
   employer         : # employer
   uri              : # URL
