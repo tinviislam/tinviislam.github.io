@@ -17,17 +17,19 @@ Many of the features of dynamic content management systems (like Wordpress) can 
 
 Professional Experience
 ======
-- Lecturer, Department of Civil Engineering (July 2024 ~ Ongoing)
+- Graduate Assistant, Department of Civil, Construction, and Environmental Engineering (August 2026 – Ongoing)
+  [North Carolina State University](https://ccee.ncsu.edu/)
+- Lecturer (On leave), Department of Civil Engineering (July 2024 – July 2026)
   [Bangladesh University of Business and Technology (BUBT)](https://bubt.edu.bd/)
-- Lecturer, Department of Civil Engineering, (May 2021 ~ June 2024)
-  [Sonargaon University (SU)](https://su.edu.bd/)
+- Lecturer, Department of Civil Engineering (May 2021 – June 2024)
+  [Sonargaon University](https://su.edu.bd/)
 
 
 Academic Credential
 ======
 - MSc in Civil Engineering (Transportation), 2025
   [Bangladesh University of Engineering and Technology (BUET)](https://www.buet.ac.bd/)
-- BSc in Civil Engineering (Transportation), 2021
+- BSc in Civil Engineering, 2021
   [Bangladesh University of Engineering and Technology (BUET)](https://www.buet.ac.bd/)
 
 Getting started
