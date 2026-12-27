@@ -27,6 +27,7 @@ Professional Experience
   [Bangladesh University of Business and Technology (BUBT)](https://bubt.edu.bd/)
 - Lecturer, Department of Civil Engineering (May 2021 – June 2024)<br>
   [Sonargaon University](https://su.edu.bd/)
+
 Academic Credential
 ======
 - M.Sc. in Civil Engineering (Transportation), 2025<br>
