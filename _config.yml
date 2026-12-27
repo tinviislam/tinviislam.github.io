@@ -17,7 +17,7 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "🚦🚆🛣️🚸🍜🌍✈️"
-  pronouns         : "she/her"  
+  pronouns         : # "she/her" 
   bio              : "<strong>Transport Enthusiast</strong>, <strong>Epicure</strong>, <strong>Wanderer</strong>"
   location         : "Raleigh, NC, United States"
   employer         : # employer
