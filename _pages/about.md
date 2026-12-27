@@ -7,9 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-I am a Civil Engineer specializing in Transportation Planning and Traffic Safety Modeling. Experienced in discrete choice models, econometric models, and traffic simulation, with proficiency in R and VISSIM. Currently researching trends and dynamics in the motor vehicle population and mode choice behavior for MRT access and egress. Actively seeking PhD opportunities to advance innovative, data-driven transportation research focused on emerging and sustainable solutions.
+as-sa-LAA-mu ʿa-LAY-kum wa raḥ-ma-tul-LAA-hi wa ba-ra-KAA-tuh
+*May the peace, mercy, and blessings of Allah be upon you*
 
-A data-driven personal website
+I am a civil engineering graduate student. I am interested in how microtransit and other emerging mobility services can make transportation more equitable, and in using econometric models to study how people travel. Before joining NC State, I studied trends in the motor vehicle population and mode choice behavior for Mass Rapid Transit (MRT) access and egress. I have experience with discrete choice models, econometric models, and traffic simulation, and I work with R and VISSIM. I am always happy to connect about research and collaboration.
+
+Thrust behind my research interests
 ======
 Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
 
