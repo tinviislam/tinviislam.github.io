@@ -1,9 +1,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Tinvi Islam Tisha"
+title                    : "🚦🚆🛣️🚸🍜🌍✈️"
 title_separator          : "-"
-name                     : &name "Tinvi Islam Tisha"
+name                     : &name "Tinvi Islam"
 description              : &description "Academic Portfolio of Tinvi Islam Tisha"  # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://tinviislam.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -16,11 +16,11 @@ repository               : "tinviislam/tinviislam.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Hello!"
+  name             : "Tinvi Islam Tisha"
   pronouns         : "she/her"  
   bio              : "<strong>Transport Enthusiast</strong>, <strong>Epicure</strong>, <strong>Wanderer</strong>"
   location         : "Raleigh, NC, US"
-  employer         : "NCSU"
+  employer         : # employer
   uri              : # URL
   email            : "tinviislamtisha@gmail.com" 
 
